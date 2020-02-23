@@ -18,5 +18,3 @@
 * As I've been focused primarily on back end for the past few years, learning React and doing a project in it with 48 hours was not the best of ideas
 * Heroku handles SSL differently which sometimes results in cert issues. SSL validation has to be turned off at least in the free tier, or upgrade to paid tier and provide your own cert
 
-* 
-
